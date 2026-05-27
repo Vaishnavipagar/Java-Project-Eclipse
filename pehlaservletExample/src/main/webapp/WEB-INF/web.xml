@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+  <display-name>pehlaservletExample</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>index.xhtml</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+    <welcome-file>default.xhtml</welcome-file>
+  </welcome-file-list>
+  
+  <servlet>
+  <servlet-name>FirstServlet</servlet-name>
+  <servlet-class>com.servletExample.CyberServlet</servlet-class>
+  
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>FirstServlet</servlet-name>
+  <url-pattern>/cyber</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>SecondServlet</servlet-name>
+  <servlet-class>com.servletExample.SuccessServlet</servlet-class>
+  
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>SecondServlet</servlet-name>
+  <url-pattern>/Sucess</url-pattern>
+  </servlet-mapping>
+  
+  
+    <servlet>
+  <servlet-name>ThirdServlet</servlet-name>
+  <servlet-class>com.servletExample.secondExample</servlet-class>
+  
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>ThirdServlet</servlet-name>
+  <url-pattern>/khana</url-pattern>
+  </servlet-mapping>
+  
+  
+  <servlet>
+  <servlet-name>fourServlet</servlet-name>
+  <servlet-class>com.servletExample.exampleservletpratice</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>fourServlet</servlet-name>
+  <url-pattern>/food</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>thirdServlet</servlet-name>
+  <servlet-class>com.servletExample.PrimeServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>thirdServlet</servlet-name>
+  <url-pattern>/check</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>firstServlet</servlet-name>
+  <servlet-class>com.servletExample.primeexample</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>firstServlet</servlet-name>
+  <url-pattern>/check1</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+  <servlet-name>fiveServlet</servlet-name>
+  <servlet-class>com.servletExample.reportcardServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>fiveServlet</servlet-name>
+  <url-pattern>/Check3</url-pattern>
+  </servlet-mapping>
+  
+  
+  <servlet>
+  <servlet-name>Rajya</servlet-name>
+  <servlet-class>com.servletExample.Maharaja</servlet-class>
+      <init-param>
+         
+         <param-name>rajaji</param-name>
+         <param-value>Vaishnavi</param-value>
+          </init-param>
+          <init-param>
+           <param-name>senapati</param-name>
+           <param-value>Aishwarya</param-value>
+          </init-param>
+          
+           <init-param>
+           <param-name>Kaidi</param-name>
+           <param-value>Samruddhi</param-value>
+          </init-param>
+          
+          
+  </servlet>
+  <servlet-mapping>
+  <servlet-name>Rajya</servlet-name>
+  <url-pattern>/rajya</url-pattern>
+  </servlet-mapping>
+  
+  
+  <servlet>
+  <servlet-name>cafe</servlet-name>
+  <servlet-class>com.servletExample.pratice</servlet-class>
+      <init-param>
+         <param-name>cafe</param-name>
+         <param-value>Vaishnavi</param-value>
+          </init-param>
+      </servlet>
+  <servlet-mapping>
+  <servlet-name>cafe</servlet-name>
+  <url-pattern>/cybercafe</url-pattern>
+  </servlet-mapping>
+  
+  
+  <context-param>
+  <param-name>Tata</param-name>
+  <param-value>Tata Sierra</param-value>
+  </context-param>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+</web-app>

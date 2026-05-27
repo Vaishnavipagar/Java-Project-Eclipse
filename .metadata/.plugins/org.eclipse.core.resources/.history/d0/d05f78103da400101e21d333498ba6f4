@@ -1,0 +1,20 @@
+package com.setExample;
+
+
+import java.util.LinkedHashSet;
+
+public class Example3 {
+
+	public static void main(String[] args) {
+		LinkedHashSet<String> str=new LinkedHashSet<String>();
+
+		str.add("vaishnavi");
+		str.add("aishwarya");
+		str.add("sonal");
+		str.add("prerna");
+		str.add("milind");
+		
+		System.out.println(str);
+	}
+
+}

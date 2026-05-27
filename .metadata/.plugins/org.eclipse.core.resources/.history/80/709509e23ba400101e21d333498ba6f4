@@ -1,0 +1,15 @@
+package com.setExample;
+
+import java.util.HashSet;
+
+public class SetExample2 {
+
+	public static void main(String[] args) {
+		HashSet<String> str=new HashSet<String>();
+		//str.add("hi");
+		//str.add("Car");
+		str.add("Vaishnavi");
+		System.out.println(str.hashCode());
+	}
+
+}

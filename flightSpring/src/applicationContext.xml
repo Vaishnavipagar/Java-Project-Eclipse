@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+<beans  
+    xmlns="http://www.springframework.org/schema/beans"  
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  
+    xmlns:p="http://www.springframework.org/schema/p"  
+    xsi:schemaLocation="http://www.springframework.org/schema/beans  
+               http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">  
+
+ <!-- Flight Beans -->
+    <bean id="flight1" class="flightcustomer.Flight">
+        <constructor-arg value="101" type="int"/>
+        <constructor-arg value="Indigo 6E-201"/>
+        <constructor-arg value="Pune"/>
+        <constructor-arg value="Delhi"/>
+        <constructor-arg value="5500" type="int"/>
+    </bean>
+
+    <bean id="flight2" class="flightcustomer.Flight">
+        <constructor-arg value="102" type="int"/>
+        <constructor-arg value="Air India AI-301"/>
+        <constructor-arg value="Mumbai"/>
+        <constructor-arg value="Bangalore"/>
+        <constructor-arg value="6200" type="int"/>
+    </bean>
+
+    <bean id="flight3" class="flightcustomer.Flight">
+        <constructor-arg value="103" type="int"/>
+        <constructor-arg value="Vistara UK-401"/>
+        <constructor-arg value="Delhi"/>
+        <constructor-arg value="Hyderabad"/>
+        <constructor-arg value="7000" type="int"/>
+    </bean>
+
+    <bean id="flight4" class="flightcustomer.Flight">
+        <constructor-arg value="104" type="int"/>
+        <constructor-arg value="Akasa AK-501"/>
+        <constructor-arg value="Pune"/>
+        <constructor-arg value="Jaipur"/>
+        <constructor-arg value="4800" type="int"/>
+    </bean>
+
+    <!-- Customer Beans -->
+    <bean id="customer1" class="flightcustomer.Customer">
+        <constructor-arg value="1" type="int"/>
+        <constructor-arg value="Vaishnavi Pagar"/>
+        <constructor-arg value="vaishnavi@gmail.com"/>
+        <constructor-arg value="6E-201"/>
+        <constructor-arg value="A1"/>
+    </bean>
+
+    <bean id="customer2" class="flightcustomer.Customer">
+        <constructor-arg value="2" type="int"/>
+        <constructor-arg value="Sagar Pagar"/>
+        <constructor-arg value="sagar@gmail.com"/>
+        <constructor-arg value="AI-301"/>
+        <constructor-arg value="B4"/>
+    </bean>
+
+    <bean id="customer3" class="flightcustomer.Customer">
+        <constructor-arg value="3" type="int"/>
+        <constructor-arg value="Zulfikar Sir"/>
+        <constructor-arg value="zulfikar@gmail.com"/>
+        <constructor-arg value="UK-401"/>
+        <constructor-arg value="C2"/>
+    </bean>
+
+    <bean id="customer4" class="flightcustomer.Customer">
+        <constructor-arg value="4" type="int"/>
+        <constructor-arg value="Siddharth Sir"/>
+        <constructor-arg value="sid@gmail.com"/>
+        <constructor-arg value="AK-501"/>
+        <constructor-arg value="D5"/>
+    </bean>
+
+    <!-- Airport Beans -->
+    <bean id="airport1" class="flightcustomer.Airport">
+        <constructor-arg value="1111" type="int"/>
+        <constructor-arg value="Pune Airport"/>
+        <constructor-arg value="Pune"/>
+        <constructor-arg>
+            <map>
+                <entry key-ref="flight1" value-ref="customer2"/>
+                <entry key-ref="flight3" value-ref="customer2"/>
+                <entry key-ref="flight4" value-ref="customer3"/>
+            </map>
+        </constructor-arg>
+    </bean>
+
+    <bean id="airport2" class="flightcustomer.Airport">
+        <constructor-arg value="2222" type="int"/>
+        <constructor-arg value="Mumbai Airport"/>
+        <constructor-arg value="Mumbai"/>
+        <constructor-arg>
+            <map>
+                <entry key-ref="flight2" value-ref="customer1"/>
+                <entry key-ref="flight3" value-ref="customer1"/>
+                <entry key-ref="flight4" value-ref="customer4"/>
+            </map>
+        </constructor-arg>
+    </bean>
+
+  
+</beans>

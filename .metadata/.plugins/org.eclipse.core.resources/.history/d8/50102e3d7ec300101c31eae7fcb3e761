@@ -1,0 +1,18 @@
+package com.basicJdbc;
+
+public class Mainrest {
+
+	public static void main(String[] args) {
+		Restaurant r1 = new Restaurant(1,"The spice hub","Mumbai","Panner Tikka",4.5);
+		Restaurant r2 = new Restaurant(2,"Grape Ambassy","Nashik","Misal",5.0);
+		Restaurant r3 = new Restaurant(3,"Panchayat","College Road Nashik","ColdCoffee",4.3);
+		Restaurant r4 = new Restaurant(4,"MohanThali","Nashik","Aamras",5.5);
+		Restaurant r5 = new Restaurant(5,"Irani Cafe","Pune","Veg Sandwich",4.5);
+		Restaurant r6 = new Restaurant(6,"Mirch Masala","Pune","Kaju Curry",4.5);
+		Restaurant r7 = new Restaurant(7,"Taj Hotel","Mumbai","Chai",2.5);
+		Restaurant r8 = new Restaurant(8,"Royal Tadka","Mumbai","Dal Tadka",4.0);
+		Restaurant r9 = new Restaurant(9,"Sweet Craving","Mumbai","Gulab Jamun",4.4);
+		Restaurant r10 = new Restaurant(10,"Aai","Pune","Aaloo Paratha",4.5);
+		
+}
+}

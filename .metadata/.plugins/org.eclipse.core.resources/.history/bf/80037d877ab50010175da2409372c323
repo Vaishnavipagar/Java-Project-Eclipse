@@ -1,0 +1,14 @@
+package com.fileHandlingbasic;
+
+import java.io.File;
+
+public class pehlaKaam {
+
+	public static void main(String[] args) {
+		
+		File file=new File("C:\\Users\\vaish\\OneDrive\\Desktop\\CCSP11\\");
+		
+		
+	}
+
+}

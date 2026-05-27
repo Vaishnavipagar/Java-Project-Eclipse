@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;SpringMVCRestaurantMenu&apos;" deleteContents="false" description="Delete resource &apos;SpringMVCRestaurantMenu&apos;" element1="/SpringMVCRestaurantMenu" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1769232901773"/>
+</session>

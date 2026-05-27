@@ -1,0 +1,21 @@
+INDEX VERSION 1.134
+D:\javaallcode\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1555999996.index
+\BankAccount\src\main\java
+D:\javaallcode\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\407746153.index
+\MiniProject\src\main\java
+D:\javaallcode\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\590241913.index
+\pehlJSPbasics\src\main\java
+D:\javaallcode\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1207577618.index
+\ActionTagsJsp\src\main\java
+D:\javaallcode\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1819585658.index
+\JSTL\src\main\java
+D:\javaallcode\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4191398550.index
+\SpringMVCRestaurant\src\main\resources
+D:\javaallcode\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2162317775.index
+\librarymanagementSystem\src\main\java
+D:\javaallcode\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3486840284.index
+\ReportCardMVCpro1\src\main\java
+D:\javaallcode\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\420917784.index
+\librarymanagementSystem\src\main\java
+D:\javaallcode\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1142447782.index
+\SpringMVCRestaurant\src\main\java

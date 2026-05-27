@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+<beans  
+    xmlns="http://www.springframework.org/schema/beans"  
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  
+    xmlns:p="http://www.springframework.org/schema/p"  
+    xsi:schemaLocation="http://www.springframework.org/schema/beans  
+               http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">  
+  
+  
+<bean id="rest1" class="com.beanResturant.Resturant">
+        <property name="id" value="1"/>
+        <property name="name" value="Spice Hub"/>
+        <property name="address" value="Pune"/>
+        <property name="best" value="Paneer Tikka"/>
+        <property name="rating" value="4.5"/>
+    </bean>
+    
+  <bean id="rest2" class="com.beanResturant.Resturant">
+        <property name="id" value="2"/>
+        <property name="name" value="Food Court"/>
+        <property name="address" value="Mumbai"/>
+        <property name="best" value="Veg Thali"/>
+        <property name="rating" value="4.2"/>
+    </bean>
+    
+    <bean id="rest3" class="com.beanResturant.Resturant">
+        <property name="id" value="3"/>
+        <property name="name" value="Royal Treat"/>
+        <property name="address" value="Nashik"/>
+        <property name="best" value="Biryani"/>
+        <property name="rating" value="4.8"/>
+    </bean>
+    
+    <bean id="rest4" class="com.beanResturant.Resturant">
+        <property name="id" value="4"/>
+        <property name="name" value="Urban Cafe"/>
+        <property name="address" value="Nagpur"/>
+        <property name="best" value="Pasta"/>
+        <property name="rating" value="4.0"/>
+    </bean>
+    
+     <bean id="rest5" class="com.beanResturant.Resturant">
+        <property name="id" value="5"/>
+        <property name="name" value="Tandoor House"/>
+        <property name="address" value="Aurangabad"/>
+        <property name="best" value="Butter Naan"/>
+        <property name="rating" value="4.6"/>
+    </bean>
+    
+ 
+  
+</beans>

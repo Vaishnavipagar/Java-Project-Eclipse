@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+<beans  
+    xmlns="http://www.springframework.org/schema/beans"  
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  
+    xmlns:p="http://www.springframework.org/schema/p"  
+    xsi:schemaLocation="http://www.springframework.org/schema/beans  
+               http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">  
+  
+<bean id="product1" class="com.productinfo.Product">  
+<property name="id" value="1001"></property>
+<property name="name" value="5 Star"></property>  
+<property name="tagline" value="khao aur kho jao!"></property> 
+<property name="price" value="20"></property>  
+</bean>  
+
+
+<bean id="product2" class="com.productinfo.Product">
+    <property name="id" value="1002"></property>
+    <property name="name" value="Dairy Milk"></property>
+    <property name="tagline" value="Kuch meetha ho jaye"></property>
+    <property name="price" value="40"></property>
+</bean>
+
+<bean id="product3" class="com.productinfo.Product">
+    <property name="id" value="1003"></property>
+    <property name="name" value="KitKat"></property>
+    <property name="tagline" value="Have a break, have a KitKat"></property>
+    <property name="price" value="30"></property>
+</bean>
+
+<bean id="product4" class="com.productinfo.Product">
+    <property name="id" value="1004"></property>
+    <property name="name" value="Munch"></property>
+    <property name="tagline" value="Crunchy fun"></property>
+    <property name="price" value="25"></property>
+</bean>
+
+<bean id="product5" class="com.productinfo.Product">
+    <property name="id" value="1005"></property>
+    <property name="name" value="Perk"></property>
+    <property name="tagline" value="Thodi si meethi, thodi si crispy"></property>
+    <property name="price" value="20"></property>
+</bean>
+
+<bean id="product6" class="com.productinfo.Product">
+    <property name="id" value="1006"></property>
+    <property name="name" value="Snickers"></property>
+    <property name="tagline" value="You are not you when you are hungry"></property>
+    <property name="price" value="45"></property>
+</bean>
+
+<bean id="product7" class="com.productinfo.Product">
+    <property name="id" value="1007"></property>
+    <property name="name" value="Milky Bar"></property>
+    <property name="tagline" value="The sweet taste of childhood"></property>
+    <property name="price" value="15"></property>
+</bean>
+
+<bean id="product8" class="com.productinfo.Product">
+    <property name="id" value="1008"></property>
+    <property name="name" value="Fuse"></property>
+    <property name="tagline" value="Nutty chocolate delight"></property>
+    <property name="price" value="35"></property>
+</bean>
+
+<bean id="product9" class="com.productinfo.Product">
+    <property name="id" value="1009"></property>
+    <property name="name" value="Eclairs"></property>
+    <property name="tagline" value="Chocolatey chew"></property>
+    <property name="price" value="5"></property>
+</bean>
+
+<bean id="product10" class="com.productinfo.Product">
+    <property name="id" value="1010"></property>
+    <property name="name" value="Cadbury Gems"></property>
+    <property name="tagline" value="Colorful chocolate fun"></property>
+    <property name="price" value="10"></property>
+</bean>
+
+
+<bean id="product11" class="com.productinfo.Product">
+<constructor-arg value="3003" type="int"></constructor-arg>
+<constructor-arg value="Mentos"></constructor-arg>
+<constructor-arg value="Dimag ki Batti Jala de"></constructor-arg>
+<constructor-arg value="5" type="int"></constructor-arg>
+</bean>
+
+
+  
+</beans>

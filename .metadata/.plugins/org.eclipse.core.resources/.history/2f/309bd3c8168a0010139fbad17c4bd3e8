@@ -1,0 +1,16 @@
+package ExceptionHandling;
+
+public class ThrowExample {
+
+	public static void main(String[] args) {
+		int age=12;
+		if(age<18) {
+			throw new ArithmeticException("Bacha hai abhi");
+		}
+		else
+		{
+			System.out.println("Driving licence issued!");
+		}
+	}
+
+}

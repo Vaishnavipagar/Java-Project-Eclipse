@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="D:\javaallcode\SpringJdbcExample\src\main\java\com\companyinfo\MainClass.java"/>
+			<item value="D:\javaallcode\DoctorJPQL\src\main\java\com\hospital\Doctor.java"/>
+			<item value="D:\javaallcode\ActorMovieJPA\src\main\java\com\bollytolly\App.java"/>
+			<item value="D:\javaallcode\PersonAadharJPA\src\main\java\com\personaadhar\App.java"/>
+			<item value="D:\javaallcode\CarShowroomJPA\src\main\java\com\carshowroom\App.java"/>
+			<item value="D:\javaallcode\SongsHiberAnno\src\main\java\com\songsinfo\App.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="internal"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+			<item value="com.restaurantinfo"/>
+			<item value="com.empinfo"/>
+			<item value="com.companyinfo"/>
+			<item value="com.studentinfo"/>
+			<item value="com.employee"/>
+			<item value="com.hospital"/>
+			<item value="com.productExample"/>
+			<item value="com.bollytolly"/>
+			<item value="com.authorbook"/>
+			<item value="com.institute"/>
+			<item value="com.institute.StudentTrainerJPA"/>
+			<item value="com."/>
+			<item value="com.personaadhar"/>
+			<item value="com.employeeinfo"/>
+			<item value="com.Resturant"/>
+		</list>
+		<list key="groupId">
+			<item value="com.restaurantinfo"/>
+			<item value="com.empinfo"/>
+			<item value="com.companyinfo"/>
+			<item value="com.studentinfo"/>
+			<item value="com.employee"/>
+			<item value="com.hospital"/>
+			<item value="com.productExample"/>
+			<item value="com.bollytolly"/>
+			<item value="com.authorbook"/>
+			<item value="com.institute"/>
+			<item value="com."/>
+			<item value="com.personaadhar"/>
+			<item value="com.employeeinfo"/>
+			<item value="com.Resturant"/>
+			<item value="com.carshowroom"/>
+		</list>
+		<list key="artifactId">
+			<item value="SpringMVCRestaurant"/>
+			<item value="SpringMVCRestaurantMenu"/>
+			<item value="springpraticejdbc"/>
+			<item value="SpringJdbcExample"/>
+			<item value="PehlaSpringAnno"/>
+			<item value="EmployeeJSQL"/>
+			<item value="DoctorJPQL"/>
+			<item value="productcustomer"/>
+			<item value="ActorMovieJPA"/>
+			<item value="authorbookJPA"/>
+			<item value="StudentinstituteJPA"/>
+			<item value="StudentTrainerJPA"/>
+			<item value="PersonAadharJPA"/>
+			<item value="EmployeeAddressJPA"/>
+			<item value="Resturantinfo"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

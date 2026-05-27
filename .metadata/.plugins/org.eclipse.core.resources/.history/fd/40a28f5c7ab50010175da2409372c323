@@ -1,0 +1,10 @@
+package com.fileHandlingbasic;
+
+public class pehlaKaam {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

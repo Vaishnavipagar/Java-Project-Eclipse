@@ -1,0 +1,44 @@
+package com.basicJdbc;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+public class Mainrest {
+
+	public static void main(String[] args) throws ClassNotFoundException, SQLException {
+		Restaurant r1 = new Restaurant(1,"The spice hub","Mumbai","Panner Tikka",4.5);
+		Restaurant r2 = new Restaurant(2,"Grape Ambassy","Nashik","Misal",5.0);
+		Restaurant r3 = new Restaurant(3,"Panchayat","College Road Nashik","ColdCoffee",4.3);
+		Restaurant r4 = new Restaurant(4,"MohanThali","Nashik","Aamras",5.5);
+		Restaurant r5 = new Restaurant(5,"Irani Cafe","Pune","Veg Sandwich",4.5);
+		Restaurant r6 = new Restaurant(6,"Mirch Masala","Pune","Kaju Curry",4.5);
+		Restaurant r7 = new Restaurant(7,"Taj Hotel","Mumbai","Chai",2.5);
+		Restaurant r8 = new Restaurant(8,"Royal Tadka","Mumbai","Dal Tadka",4.0);
+		Restaurant r9 = new Restaurant(9,"Sweet Craving","Mumbai","Gulab Jamun",4.4);
+		Restaurant r10 = new Restaurant(10,"Aai","Pune","Aaloo Paratha",4.5);
+		
+		 String url="jdbc:mysql://127.0.0.1:3306/RestaurantDB";
+	  	  String uname="root";
+	  	  String pass="root@123";
+		
+	  	 Class.forName("com.mysql.cj.jdbc.Driver");
+		  Connection con=DriverManager.getConnection(url,uname,pass);
+	      
+		  
+		  PreparedStatement pstmt=
+				  con.prepareStatement("insert into book_info values(?,?,?,?)");
+        pstmt.setInt(1 ,r1.getId());
+        pstmt.setString(2,r1.getName());
+        pstmt.setString(3,r1.getAddress());
+        pstmt.setString(4,r1.getBestfood());
+        pstmt.setString(5,r1.getRating());
+        
+        
+        
+        
+		  
+}
+}

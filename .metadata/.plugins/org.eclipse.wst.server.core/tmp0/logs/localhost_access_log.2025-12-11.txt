@@ -1,0 +1,14 @@
+127.0.0.1 - - [11/Dec/2025:18:47:36 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:18:47:37 +0530] "GET /BankAccount/addaccount.html HTTP/1.1" 200 522
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:18:47:37 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:18:48:22 +0530] "GET /BankAccount/openaccount.jsp?acc_no=12345&fname=Vaishnavi&lname=Pagar&bal=500 HTTP/1.1" 500 2387
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:18:50:17 +0530] "GET /BankAccount/addaccount.html HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:18:50:18 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:18:50:26 +0530] "GET /BankAccount/openaccount.jsp?acc_no=12345&fname=Vaishnavi&lname=Pagar&bal=500 HTTP/1.1" 500 2387
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:18:51:37 +0530] "GET /BankAccount/addaccount.html HTTP/1.1" 200 522
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:18:51:38 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:18:51:49 +0530] "GET /BankAccount/openaccount.jsp?acc_no=12345&fname=Vaishanvi&lname=Pagar&bal=500 HTTP/1.1" 500 2387
+127.0.0.1 - - [11/Dec/2025:19:05:46 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:19:05:46 +0530] "GET /BankAccount/addaccount.html HTTP/1.1" 200 520
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:19:05:59 +0530] "GET /BankAccount/openaccount.jsp?acc_no=12345&fname=Vaishanvi&lname=Pagar&bal=500 HTTP/1.1" 200 580
+0:0:0:0:0:0:0:1 - - [11/Dec/2025:19:06:42 +0530] "GET /BankAccount/openaccount.jsp?acc_no=123456&fname=Samruddhi&lname=Kamte&bal=1000 HTTP/1.1" 200 580

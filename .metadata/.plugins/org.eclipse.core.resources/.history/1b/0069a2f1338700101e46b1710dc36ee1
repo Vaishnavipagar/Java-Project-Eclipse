@@ -1,0 +1,9 @@
+package com.RecursionExample;
+//Write a code to check if a number is prime or not using recursion
+public class Prime {
+	static boolean Prime(int n,int i) {
+		
+		
+	}
+
+}

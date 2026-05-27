@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+<beans  
+    xmlns="http://www.springframework.org/schema/beans"  
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  
+    xmlns:p="http://www.springframework.org/schema/p"  
+    xsi:schemaLocation="http://www.springframework.org/schema/beans  
+               http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">  
+  
+<bean id="product1" class="com.supermarketinfo.product">
+        <constructor-arg value="1001" type="int"></constructor-arg>
+        <constructor-arg value="I phone 17"></constructor-arg>
+        <constructor-arg value="Kidney bechna hoga!"></constructor-arg>
+        <constructor-arg value="150000" type="int"></constructor-arg>
+        </bean>
+    
+    <bean id="product2" class="com.supermarketinfo.product">
+        <constructor-arg value="2002" type="int"></constructor-arg>
+        <constructor-arg value="One plus 13R"></constructor-arg>
+        <constructor-arg value="Best in Innovation"></constructor-arg>
+        <constructor-arg value="44999" type="int"></constructor-arg>
+        </bean>
+        
+         <bean id="product3" class="com.supermarketinfo.product">
+        <constructor-arg value="3002" type="int"></constructor-arg>
+        <constructor-arg value="Samsung TV 44"></constructor-arg>
+        <constructor-arg value="feel the real world!"></constructor-arg>
+        <constructor-arg value="30000" type="int"></constructor-arg>
+        </bean>
+        
+         <bean id="product4" class="com.supermarketinfo.product">
+        <constructor-arg value="4004" type="int"></constructor-arg>
+        <constructor-arg value="HP Victus"></constructor-arg>
+        <constructor-arg value="Best in Gaming"></constructor-arg>
+        <constructor-arg value="79999" type="int"></constructor-arg>
+        </bean>
+        
+         <bean id="product5" class="com.supermarketinfo.product">
+        <constructor-arg value="5005" type="int"></constructor-arg>
+        <constructor-arg value="Mac Book Air pro"></constructor-arg>
+        <constructor-arg value="Best in features"></constructor-arg>
+        <constructor-arg value="149999" type="int"></constructor-arg>
+        </bean>
+        
+         <bean id="product6" class="com.supermarketinfo.product">
+        <constructor-arg value="6006" type="int"></constructor-arg>
+        <constructor-arg value="JBL Party Box"></constructor-arg>
+        <constructor-arg value="Best in sound"></constructor-arg>
+        <constructor-arg value="39999" type="int"></constructor-arg>
+        </bean>
+        
+         <bean id="product7" class="com.supermarketinfo.product">
+        <constructor-arg value="7007" type="int"></constructor-arg>
+        <constructor-arg value="Titan Watch"></constructor-arg>
+        <constructor-arg value="Best in design"></constructor-arg>
+        <constructor-arg value="5999" type="int"></constructor-arg>
+        </bean>
+        
+         <bean id="product8" class="com.supermarketinfo.product">
+        <constructor-arg value="8008" type="int"></constructor-arg>
+        <constructor-arg value="Yamaha Guitar"></constructor-arg>
+        <constructor-arg value="Best in String"></constructor-arg>
+        <constructor-arg value="7999" type="int"></constructor-arg>
+        </bean>
+        
+        
+        
+ 
+    <bean id="customer1" class="com.supermarketinfo.customer">
+        <constructor-arg value="1" type="int"></constructor-arg>
+        <constructor-arg value="vaishnavi pagar"></constructor-arg>
+        <constructor-arg value="Nashik"></constructor-arg>
+        </bean>
+   
+   
+   <bean id="customer2" class="com.supermarketinfo.customer">
+        <constructor-arg value="2" type="int"></constructor-arg>
+        <constructor-arg value="Sagar pagar"></constructor-arg>
+        <constructor-arg value="Pune"></constructor-arg>
+       </bean>
+         
+          <bean id="customer3" class="com.supermarketinfo.customer">
+        <constructor-arg value="3" type="int"></constructor-arg>
+        <constructor-arg value="Zulfikar Sir"></constructor-arg>
+        <constructor-arg value="Akola"></constructor-arg>
+       </bean>
+       
+        <bean id="customer4" class="com.supermarketinfo.customer">
+        <constructor-arg value="4" type="int"></constructor-arg>
+        <constructor-arg value="siddharth sir"></constructor-arg>
+        <constructor-arg value="Mumbai"></constructor-arg>
+       </bean>
+       
+       
+       <bean id="super1" class="com.supermarketinfo.supermarket">
+        <constructor-arg value="1234" type="int"></constructor-arg>
+        <constructor-arg value="Reliance-Mart"></constructor-arg>
+         <constructor-arg value="Kothrud"></constructor-arg>
+        <constructor-arg>
+           <map>
+             <entry key-ref="product1" value-ref="customer2"></entry>
+             <entry key-ref="product3" value-ref="customer2"></entry>
+             <entry key-ref="product5" value-ref="customer3"></entry>
+             </map>
+        </constructor-arg>
+       </bean>
+       
+       
+          <bean id="super2" class="com.supermarketinfo.supermarket">
+        <constructor-arg value="9876" type="int"></constructor-arg>
+        <constructor-arg value="D-Mart"></constructor-arg>
+         <constructor-arg value="Karve Nagar"></constructor-arg>
+        <constructor-arg>
+           <map>
+             <entry key-ref="product2" value-ref="customer1"></entry>
+             <entry key-ref="product3" value-ref="customer1"></entry>
+             <entry key-ref="product6" value-ref="customer4"></entry>
+              <entry key-ref="product7" value-ref="customer4"></entry>
+             <entry key-ref="product8" value-ref="customer1"></entry>
+           </map>
+       </constructor-arg>
+        </bean>
+   
+  
+</beans>
